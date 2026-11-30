@@ -40,4 +40,4 @@ Das Spiel ist 100% unabhängig und benötigt **keine Installation**:
 ---
 
 ## ❤️ Über die Heldin Emma
-Emma ist eine wunderschöne Münsterländer/Spaniel-Hündin mit schokobraunem Kopf, seidigen Schlappohren, fröhlich wedelnder Rute und ihrem markanten pinkfarbenen Halsband. Das Spiel wurde direkt nach ihrem Vorbild modelliert!
+Emma ist eine wunderschöne Kleine Münsterländer-Hündin mit schokobraunem Kopf, seidigen Schlappohren, fröhlich wedelnder Rute und ihrem markanten pinkfarbenen Halsband. Das Spiel wurde direkt nach ihrem Vorbild modelliert!

@@ -263,7 +263,7 @@ const Sprites = {
         ctx.arc(headX + 7, headY - 6, 3, Math.PI * 1.1, Math.PI * 1.9);
         ctx.stroke();
 
-        // Emma's Silky Long Floppy Brown Ears (Characteristic Münsterländer/Spaniel ears)
+        // Emma's Silky Long Floppy Brown Ears (Characteristic Kleiner Münsterländer ears)
         ctx.save();
         ctx.translate(headX - 3, headY - 6);
         ctx.rotate(0.35 + earBounce);
