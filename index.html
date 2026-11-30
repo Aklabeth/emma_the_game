@@ -35,7 +35,7 @@
         <div class="hud-right">
             <div class="hud-pill" id="hudBones">🦴 0 / 28</div>
             <div class="hud-pill" id="hudScore">Punkte: 0</div>
-            <button class="hud-btn" id="btnMute">🔊 Ton</button>
+            <button class="hud-btn" id="btnMute">🔊<span class="hud-btn-text"> Ton</span></button>
             <button class="hud-btn" id="btnPause">⏸️</button>
         </div>
     </div>
@@ -84,9 +84,18 @@
                 <div style="margin-top: 8px; border-top: 1px solid #e2e8f0; padding-top: 8px;">
                     <p style="font-size: 13px; font-weight: 700; color: #64748b; margin-bottom: 6px;">Level direkt wählen:</p>
                     <div class="btn-row">
-                        <button class="btn btn-secondary btn-lvl" data-level="0" style="padding: 8px 8px; font-size: 13px;">1. Park 🌳</button>
-                        <button class="btn btn-secondary btn-lvl" data-level="1" style="padding: 8px 8px; font-size: 13px;">2. Vorstadt 🏙️</button>
-                        <button class="btn btn-secondary btn-lvl" data-level="2" style="padding: 8px 8px; font-size: 13px;">3. Paradies 🏆</button>
+                        <button class="btn btn-secondary btn-lvl" data-level="0">
+                            <span class="lvl-title">1. Park</span>
+                            <span class="lvl-icon">🌳</span>
+                        </button>
+                        <button class="btn btn-secondary btn-lvl" data-level="1">
+                            <span class="lvl-title">2. Vorstadt</span>
+                            <span class="lvl-icon">🏙️</span>
+                        </button>
+                        <button class="btn btn-secondary btn-lvl" data-level="2">
+                            <span class="lvl-title">3. Paradies</span>
+                            <span class="lvl-icon">🏆</span>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -155,9 +164,18 @@
                 <div style="margin-top: 10px; border-top: 1px solid #e2e8f0; padding-top: 10px;">
                     <p style="font-size: 13px; font-weight: 700; color: #64748b; margin-bottom: 6px;">Level wechseln:</p>
                     <div class="btn-row">
-                        <button class="btn btn-secondary btn-lvl" data-level="0" style="padding: 8px 8px; font-size: 13px;">Level 1 🌳</button>
-                        <button class="btn btn-secondary btn-lvl" data-level="1" style="padding: 8px 8px; font-size: 13px;">Level 2 🏙️</button>
-                        <button class="btn btn-secondary btn-lvl" data-level="2" style="padding: 8px 8px; font-size: 13px;">Level 3 🏆</button>
+                        <button class="btn btn-secondary btn-lvl" data-level="0">
+                            <span class="lvl-title">1. Park</span>
+                            <span class="lvl-icon">🌳</span>
+                        </button>
+                        <button class="btn btn-secondary btn-lvl" data-level="1">
+                            <span class="lvl-title">2. Vorstadt</span>
+                            <span class="lvl-icon">🏙️</span>
+                        </button>
+                        <button class="btn btn-secondary btn-lvl" data-level="2">
+                            <span class="lvl-title">3. Paradies</span>
+                            <span class="lvl-icon">🏆</span>
+                        </button>
                     </div>
                 </div>
             </div>

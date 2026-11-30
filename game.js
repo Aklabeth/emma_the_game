@@ -424,7 +424,7 @@ class Game {
     updateMuteIcon(muted) {
         const btnMute = document.getElementById('btnMute');
         if (btnMute) {
-            btnMute.innerHTML = muted ? '🔇 Ton: AUS' : '🔊 Ton: AN';
+            btnMute.innerHTML = muted ? '🔇<span class="hud-btn-text"> Ton: AUS</span>' : '🔊<span class="hud-btn-text"> Ton: AN</span>';
             btnMute.classList.toggle('muted', muted);
         }
     }
@@ -1234,7 +1234,7 @@ class Game {
         if (heartsElem) {
             let html = '';
             for (let i = 0; i < this.player.maxHearts; i++) {
-                html += i < this.player.hearts ? '❤️ ' : '🖤 ';
+                html += i < this.player.hearts ? '❤️' : '🖤';
             }
             heartsElem.innerHTML = html;
         }
